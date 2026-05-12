@@ -1,0 +1,64 @@
+{
+  "words": [
+    {
+      "id": "apple",
+      "text": "apple",
+      "meaning": "苹果",
+      "topic": "fruit",
+      "image": "/assets/fruits/apple.png",
+      "phonicChunks": ["ap", "ple"],
+      "chunkColors": ["#FF6B6B", "#4ECDC4"],
+      "exampleSent": "I eat an apple every day.",
+      "exampleMeaning": "我每天吃一个苹果。",
+      "scenePosition": { "x": 22, "y": 28, "scale": 1.0 }
+    },
+    {
+      "id": "banana",
+      "text": "banana",
+      "meaning": "香蕉",
+      "topic": "fruit",
+      "image": "/assets/fruits/banana.png",
+      "phonicChunks": ["ba", "na", "na"],
+      "chunkColors": ["#FFD93D", "#FF6B6B", "#4ECDC4"],
+      "exampleSent": "The monkey loves banana.",
+      "exampleMeaning": "猴子喜欢香蕉。",
+      "scenePosition": { "x": 72, "y": 22, "scale": 1.05 }
+    },
+    {
+      "id": "orange",
+      "text": "orange",
+      "meaning": "橙子",
+      "topic": "fruit",
+      "image": "/assets/fruits/orange.png",
+      "phonicChunks": ["o", "range"],
+      "chunkColors": ["#FF8C42", "#FFD93D"],
+      "exampleSent": "I drink orange juice.",
+      "exampleMeaning": "我喝橙汁。",
+      "scenePosition": { "x": 15, "y": 62, "scale": 0.95 }
+    },
+    {
+      "id": "grape",
+      "text": "grape",
+      "meaning": "葡萄",
+      "topic": "fruit",
+      "image": "/assets/fruits/grape.png",
+      "phonicChunks": ["gra", "pe"],
+      "chunkColors": ["#9B59B6", "#E74C3C"],
+      "exampleSent": "These grapes are purple.",
+      "exampleMeaning": "这些葡萄是紫色的。",
+      "scenePosition": { "x": 68, "y": 58, "scale": 0.9 }
+    },
+    {
+      "id": "watermelon",
+      "text": "watermelon",
+      "meaning": "西瓜",
+      "topic": "fruit",
+      "image": "/assets/fruits/watermelon.png",
+      "phonicChunks": ["wa", "ter", "me", "lon"],
+      "chunkColors": ["#FF6B6B", "#4ECDC4", "#FFD93D", "#95E1D3"],
+      "exampleSent": "Watermelon is sweet in summer.",
+      "exampleMeaning": "西瓜在夏天很甜。",
+      "scenePosition": { "x": 45, "y": 75, "scale": 1.1 }
+    }
+  ]
+}

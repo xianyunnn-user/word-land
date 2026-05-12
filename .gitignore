@@ -1,0 +1,12 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# App build artifacts
+app/node_modules/
+app/dist/
+app/dist-ssr/

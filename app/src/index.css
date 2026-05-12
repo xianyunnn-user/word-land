@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 56% 9%;
+    --foreground: 0 0% 100%;
+    --card: 233 50% 15%;
+    --card-foreground: 0 0% 100%;
+    --popover: 233 50% 15%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 45 100% 50%;
+    --primary-foreground: 228 56% 9%;
+    --secondary: 233 30% 25%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 233 30% 25%;
+    --muted-foreground: 207 30% 72%;
+    --accent: 174 56% 55%;
+    --accent-foreground: 228 56% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 233 30% 25%;
+    --input: 233 30% 25%;
+    --ring: 45 100% 50%;
+    --radius: 0.75rem;
+
+    --color-bg: #0A3D7A;
+    --color-surface: rgba(20, 80, 140, 0.75);
+    --color-primary: #FFCC00;
+    --color-text: #FFFFFF;
+    --color-text-secondary: rgba(255, 255, 255, 0.65);
+    --color-accent: #4ECDC4;
+    --color-locked: rgba(10, 50, 90, 0.7);
+  }
+
+  * {
+    @apply border-border;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    font-family: 'Nunito', 'Quicksand', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    overflow: hidden;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+@layer components {
+  .island-card {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  }
+
+  .island-card:hover {
+    transform: translateY(-8px);
+  }
+
+  .island-card.unlocked {
+    box-shadow: 0 0 20px rgba(78, 205, 196, 0.3), 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  .island-card.locked {
+    filter: grayscale(0.7);
+    opacity: 0.75;
+  }
+
+  .island-base {
+    background: radial-gradient(ellipse at 50% 0%, #4A90A8 0%, #2A6A85 40%, #1A4A60 100%);
+    box-shadow: 0 12px 24px rgba(0, 30, 60, 0.4), inset 0 -4px 12px rgba(0, 20, 40, 0.3);
+  }
+
+  .nav-item {
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .nav-item.active {
+    color: var(--color-primary);
+  }
+
+  .nav-item.active svg {
+    filter: drop-shadow(0 0 8px rgba(255, 204, 0, 0.5));
+    transform: scale(1.1);
+  }
+
+  .pet-bounce {
+    animation: petBounce 2s ease-in-out infinite;
+  }
+
+  @keyframes petBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  .star-twinkle {
+    animation: twinkle 2s ease-in-out infinite;
+  }
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.3; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .page-enter {
+    animation: pageEnter 0.8s ease-out forwards;
+  }
+
+  @keyframes pageEnter {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .stagger-1 { animation-delay: 0.15s; opacity: 0; }
+  .stagger-2 { animation-delay: 0.30s; opacity: 0; }
+  .stagger-3 { animation-delay: 0.45s; opacity: 0; }
+  .stagger-4 { animation-delay: 0.60s; opacity: 0; }
+  .stagger-5 { animation-delay: 0.75s; opacity: 0; }
+}
